@@ -1,0 +1,13 @@
+{
+    "type": "Code",
+    "modid": "vsparty",
+    "name": "VS Party",
+    "authors": [
+        "Nezzych"
+    ],
+    "description": "Add party, guild system",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": "1.22.3"
+    }
+}
